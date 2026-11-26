@@ -7,8 +7,8 @@ export const profileConfig: ProfileConfig = {
 	// 2. src 目录（不以 "/" 开头，自动优化但会增加构建时间，推荐）："assets/images/avatar.webp"
 	// 3. 远程 URL："https://example.com/avatar.jpg"
 	//
-	// 头像：当前是剪影插画（E:/图片/微信图片_20260912213919_63_6.jpg 转成 avif）
-	// 想再换：替换 src/assets/images/avatar.avif，文件名保持不变即可（建议 1024x1024 正方形）
+	// 头像：Q 版牧濑红莉栖头部裁切（500x500 avif）
+	// 想再换：替换 src/assets/images/avatar.avif，文件名保持不变即可（记得同步更新 logo/favicon 和 lqips.json）
 	avatar: "assets/images/avatar.avif",
 
 	// 名字

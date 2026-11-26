@@ -76,8 +76,8 @@ export const siteConfig: SiteConfig = {
 		// 4. 网络图片: { type: "url", value: "https://example.com/logo.png", alt: "Logo" }
 		logo: {
 			type: "image",
-			// 剪影插画（源图 E:/图片/微信图片_20260912213919_63_6.jpg，512x512）
-			// 想换：替换 src/assets/images/logo.png，或改掉下面这行路径
+			// Q 版牧濑红莉栖头部裁切（500x500）
+			// 想换：替换 src/assets/images/logo.png（并同步 public/assets/images/logo.png 和 lqips.json），或改掉下面这行路径
 			// 注意：导航栏里只有 28x28（h-7 w-7），细节多的图会糊，必要时改用裁头部的版本
 			value: "assets/images/logo.png",
 			alt: "Jiongzzzz",
@@ -106,14 +106,14 @@ export const siteConfig: SiteConfig = {
 	pages: {
 		// 友链页面开关
 		friends: true,
-		// 打赏页面开关
-		sponsor: true,
+		// 打赏页面开关（当前 4 种打赏方式均停用，待放上收款码后再改为 true）
+		sponsor: false,
 		// 留言板页面开关，需要配置评论系统
 		guestbook: true,
 		// 番组计划页面开关，含追番、游戏、书籍和音乐
 		bangumi: true,
-		// 相册页面开关
-		gallery: true,
+		// 相册页面开关（当前 albums 为空，待添加相册后再改为 true）
+		gallery: false,
 		// 追番页面开关
 		anime: true,
 	},
@@ -249,7 +249,7 @@ export const siteConfig: SiteConfig = {
 		// - "avif": 仅输出 AVIF 格式（最新技术，最小体积，目前兼容性较低）
 		// - "webp": 仅输出 WebP 格式（体积适中，兼容性好）
 		// - "both": 同时输出 AVIF 和 WebP（推荐，浏览器自动选择最佳格式）
-		formats: "webp",
+		formats: "both",
 		// 图片压缩质量 (1-100)，值越低体积越小但质量越差，推荐 70-85
 		quality: 85,
 		// 为特定域名的图片添加 referrerpolicy="no-referrer" 属性
