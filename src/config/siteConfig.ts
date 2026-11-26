@@ -57,8 +57,8 @@ export const siteConfig: SiteConfig = {
 	// Favicon 配置
 	favicon: [
 		{
-			// 图标文件路径
-			src: "/favicon/favicon.ico",
+			// 图标文件路径（改文件名以破除浏览器对旧 favicon.ico 的强缓存，同时兼容 OG 生成器读本地文件）
+			src: "/favicon/favicon-v2.ico",
 			// 可选，指定主题 'light' | 'dark'
 			// theme: "light",
 			// 可选，图标大小
